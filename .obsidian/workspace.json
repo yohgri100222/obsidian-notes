@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "test-file.md",
+                "file": "business.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "test-file"
+              "title": "business"
             }
           }
         ]
@@ -190,6 +190,7 @@
   },
   "active": "0f290925d4c80d74",
   "lastOpenFiles": [
-    "test-file.md"
+    "test-file.md",
+    "business.md"
   ]
 }
